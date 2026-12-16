@@ -60,8 +60,6 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 
 8. Casos de prueba
 
-## 8. Casos de prueba
-
 | N.º | Caso de prueba | Resultado esperado |
 |:---:|---|---|
 | 1 | Registrar un paciente. | El paciente se agrega correctamente. |
