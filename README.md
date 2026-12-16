@@ -29,12 +29,12 @@ Como solución, se desarrolló un sistema en C++ que permite registrar, consulta
 
 6. Instrucciones para compilar y ejecutar
 
-1. Abrir el programa Dev-C++.
-2. Crear un nuevo proyecto de tipo **Console Application**, utilizando el lenguaje C++.
-3. Agregar al proyecto los archivos `.cpp` correspondientes al sistema.
-4. Verificar que los archivos de cabecera `.h` estén en la carpeta del proyecto y que las rutas de inclusión sean correctas.
-5. Guardar el proyecto y seleccionar la opción **Execute → Compile & Run** o presionar `F11`.
-6. Una vez finalizada la compilación, se abrirá la consola mostrando el menú principal del Sistema de Gestión de Citas Médicas.
+a. Abrir el programa Dev-C++.
+b. Crear un nuevo proyecto de tipo **Console Application**, utilizando el lenguaje C++.
+c. Agregar al proyecto los archivos `.cpp` correspondientes al sistema.
+d. Verificar que los archivos de cabecera `.h` estén en la carpeta del proyecto y que las rutas de inclusión sean correctas.
+e. Guardar el proyecto y seleccionar la opción **Execute → Compile & Run** o presionar `F11`.
+f. Una vez finalizada la compilación, se abrirá la consola mostrando el menú principal del Sistema de Gestión de Citas Médicas.
 
 Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estructura de directorios utilizada por el programa para permitir la lectura y escritura de los archivos.
 
@@ -52,7 +52,10 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 
 8. Casos de prueba
 
+## 8. Casos de prueba
+
 | N.º | Caso de prueba | Resultado esperado |
+|:---:|---|---|
 | 1 | Registrar un paciente. | El paciente se agrega correctamente. |
 | 2 | Registrar un profesional. | El profesional se almacena en el sistema. |
 | 3 | Registrar una cita médica. | La cita queda registrada con sus datos correspondientes. |
@@ -60,7 +63,7 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 | 5 | Buscar una cita. | Se muestra la información de la cita encontrada. |
 | 6 | Eliminar una cita. | La cita seleccionada deja de aparecer en el listado. |
 | 7 | Cerrar y volver a ejecutar el programa. | Se recuperan los datos guardados. |
-| 8 | Generar un reporte.  Se crea un archivo de reporte en la carpeta `reportes`. |
+| 8 | Generar un reporte. | Se crea un archivo de reporte en la carpeta `reportes`. |
 
 9. Institución
 
