@@ -1,12 +1,12 @@
 ===========================SISTEMA DE GESTION DE CITAS MEDICAS==============================
 
-##1. Nombre y descripción del proyecto
+## 1. Nombre y descripción del proyecto
 
 Sistema de Gestión de Citas Médicas
 
 Es un programa desarrollado en C++ que permite administrar pacientes, profesionales de salud y citas médicas mediante un menú en consola. Utiliza Programación Orientada a Objetos y archivos de texto para almacenar la información.
 
-##2. Integrantes del equipo
+## 2. Integrantes del equipo
 
 Flores Anahua Omar Alejandra / ofloresan 
 
@@ -14,23 +14,23 @@ Huerta Choque Joshua David / jdhuertac
 
 Marca Capacuti Kevin Xavier / kmarcac-max
 
-3. Enlace al informe colaborativo
+## 3. Enlace al informe colaborativo
 
 Google Docs: https://docs.google.com/document/d/1lNVJm0wmIu7jwbTF3F65fFgIreKjAP8J3MjWiz5AV0o/edit?usp=sharing
 
-4. Problema abordado y solución implementada
+## 4. Problema abordado y solución implementada
 
 La administración de citas médicas requiere organizar la información de los pacientes, profesionales y horarios de atención. Cuando estos datos se gestionan manualmente, pueden producirse dificultades para consultar, actualizar y mantener los registros.
 Como solución, se desarrolló un sistema en C++ que permite registrar, consultar, organizar y eliminar citas médicas, además de administrar la información de pacientes y profesionales. También utiliza archivos de texto para conservar los datos entre ejecuciones.
 
-5. Requisitos de compilación y ejecución
+## 5. Requisitos de compilación y ejecución
 
 - Sistema operativo Windows o compatible.
 - Compilador de C++ (por ejemplo, MinGW o g++).
 - Estándar de C++ compatible con las características utilizadas en el proyecto.
 - Archivos y carpetas del proyecto, especialmente `src` y `data`.
 
-6. Instrucciones para compilar y ejecutar
+## 6. Instrucciones para compilar y ejecutar
 
 a. Abrir el programa Dev-C++.
 
@@ -46,7 +46,7 @@ f. Una vez finalizada la compilación, se abrirá la consola mostrando el menú 
 
 Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estructura de directorios utilizada por el programa para permitir la lectura y escritura de los archivos.
 
-7. Principales funcionalidades
+## 7. Principales funcionalidades
 
 - Registro y listado de pacientes.
 - Registro y listado de profesionales.
@@ -58,7 +58,7 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 - Almacenamiento de información mediante archivos de texto.
 - Generación de reportes.
 
-8. Casos de prueba
+## 8. Casos de prueba
 
 | N.º | Caso de prueba | Resultado esperado |
 |:---:|---|---|
@@ -71,7 +71,7 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 | 7 | Cerrar y volver a ejecutar el programa. | Se recuperan los datos guardados. |
 | 8 | Generar un reporte. | Se crea un archivo de reporte en la carpeta `reportes`. |
 
-9. Institución
+## 9. Institución
 
 Universidad Nacional Jorge Basadre Grohmann (UNJBG)
 
