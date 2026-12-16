@@ -1,4 +1,4 @@
-===========================SISTEMA DE GESTION DE CITAS MEDICAS==============================
+# SISTEMA DE GESTION DE CITAS MEDICAS
 
 ## 1. Nombre y descripción del proyecto
 
