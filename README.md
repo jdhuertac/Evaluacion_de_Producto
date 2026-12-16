@@ -3,12 +3,15 @@
 1. Nombre y descripción del proyecto
 
 Sistema de Gestión de Citas Médicas
+
 Es un programa desarrollado en C++ que permite administrar pacientes, profesionales de salud y citas médicas mediante un menú en consola. Utiliza Programación Orientada a Objetos y archivos de texto para almacenar la información.
 
 2. Integrantes del equipo
 
-Flores Anahua Omar Alejandra / ofloresan ---
-Huerta Choque Joshua David / jdhuertac ---   
+Flores Anahua Omar Alejandra / ofloresan 
+
+Huerta Choque Joshua David / jdhuertac 
+
 Marca Capacuti Kevin Xavier / kmarcac-max
 
 3. Enlace al informe colaborativo
@@ -30,10 +33,15 @@ Como solución, se desarrolló un sistema en C++ que permite registrar, consulta
 6. Instrucciones para compilar y ejecutar
 
 a. Abrir el programa Dev-C++.
+
 b. Crear un nuevo proyecto de tipo **Console Application**, utilizando el lenguaje C++.
+
 c. Agregar al proyecto los archivos `.cpp` correspondientes al sistema.
+
 d. Verificar que los archivos de cabecera `.h` estén en la carpeta del proyecto y que las rutas de inclusión sean correctas.
+
 e. Guardar el proyecto y seleccionar la opción **Execute → Compile & Run** o presionar `F11`.
+
 f. Una vez finalizada la compilación, se abrirá la consola mostrando el menú principal del Sistema de Gestión de Citas Médicas.
 
 Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estructura de directorios utilizada por el programa para permitir la lectura y escritura de los archivos.
@@ -68,4 +76,5 @@ Nota: Se debe mantener la carpeta `data` junto al ejecutable y respetar la estru
 9. Institución
 
 Universidad Nacional Jorge Basadre Grohmann (UNJBG)
+
 Escuela Profesional de Ingeniería en Informática y Sistemas (ESIS)
