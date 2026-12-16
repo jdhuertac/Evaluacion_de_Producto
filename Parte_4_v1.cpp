@@ -7,7 +7,7 @@ public:
         ofstream archivo(nombreArchivo);
 
         if (!archivo.is_open()) {
-            cout << "\nNo se pudo guardar el archivo.\n";
+            cout << "\nNo se guardó el archivo.\n";
             return;
         }
 
@@ -51,7 +51,7 @@ public:
         ofstream archivo("reporte.txt");
 
         if (!archivo.is_open()) {
-            cout << "\nNo se pudo generar el reporte.\n";
+            cout << "\nNo se genero el reporte.\n";
             return;
         }
 
