@@ -1,4 +1,4 @@
-===========================Sistema de Gestión de Citas Médicas==============================
+===========================SISTEMA DE GESTION DE CITAS MEDICAS==============================
 
 1. Nombre y descripción del proyecto
 
@@ -7,10 +7,10 @@ Es un programa desarrollado en C++ que permite administrar pacientes, profesiona
 
 2. Integrantes del equipo
 
-|         Integrante            ---  Usuario de GitHub  |
-| Flores Anahua Omar Alejandra  ---     ofloresan       |
-| Huerta Choque Joshua David    ---     jdhuertac       |
-| Marca Capacuti Kevin Xavier   ---     kmarcac-max     |
+Integrante --- Usuairo de GitHub
+Flores Anahua Omar Alejandra --- ofloresan
+Huerta Choque Joshua David  ---  jdhuertac   
+Marca Capacuti Kevin Xavier ---  kmarcac-max   
 
 3. Enlace al informe colaborativo
 
