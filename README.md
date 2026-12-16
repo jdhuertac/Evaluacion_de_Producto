@@ -1,12 +1,12 @@
 ===========================SISTEMA DE GESTION DE CITAS MEDICAS==============================
 
-1. Nombre y descripción del proyecto
+##1. Nombre y descripción del proyecto
 
 Sistema de Gestión de Citas Médicas
 
 Es un programa desarrollado en C++ que permite administrar pacientes, profesionales de salud y citas médicas mediante un menú en consola. Utiliza Programación Orientada a Objetos y archivos de texto para almacenar la información.
 
-2. Integrantes del equipo
+##2. Integrantes del equipo
 
 Flores Anahua Omar Alejandra / ofloresan 
 
